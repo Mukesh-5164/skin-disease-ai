@@ -13,10 +13,24 @@ backend/target/
 # VS Code
 .vscode/
 
-# Environment variables
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables — real secrets
 .env
 .env.local
-application-local.properties
+.env.*.local
+
+# Spring profile files that contain secrets — gitignored
+# Developers use application-local.properties locally (see .env.example)
+# Production uses application-prod.properties on Render (env vars injected)
+backend/src/main/resources/application-local.properties
+backend/src/main/resources/application-prod.properties
+
+# .env.example is the ONLY env file that IS committed (it has no real values)
+!.env.example
+
 
 # OS files
 .DS_Store

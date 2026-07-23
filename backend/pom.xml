@@ -14,7 +14,7 @@
     </parent>
 
     <groupId>com.skinai</groupId>
-    <artifactId>REDACTED</artifactId>
+    <artifactId>skin-disease-ai</artifactId>
     <version>1.0.0</version>
     <name>Skin Disease AI</name>
     <description>Intelligent Skin Disease Identification and Severity Analysis</description>

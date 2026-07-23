@@ -69,6 +69,17 @@ backend/target/
 backend/.mvn/wrapper/maven-wrapper.jar
 
 #################################################
+# Spring Profile Secret Files
+# application-local.properties  — developer's real credentials
+# application-prod.properties   — production env-var reader
+# NEVER commit these. Use .env.example as the template.
+#################################################
+
+backend/src/main/resources/application-local.properties
+backend/src/main/resources/application-prod.properties
+
+
+#################################################
 # Spring Tool Suite
 #################################################
 
