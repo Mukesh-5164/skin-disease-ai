@@ -1,33 +1,136 @@
-HELP.md
-target/
-.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
+#################################################
+# OS Files
+#################################################
 
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
+.DS_Store
+Thumbs.db
+desktop.ini
 
-### IntelliJ IDEA ###
-.idea
-*.iws
+#################################################
+# IDE
+#################################################
+
+.vscode/
+.idea/
 *.iml
 *.ipr
+*.iws
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
+#################################################
+# Logs
+#################################################
 
-### VS Code ###
-.vscode/
+*.log
+logs/
+
+#################################################
+# Environment Files
+#################################################
+
+.env
+.env.*
+!.env.example
+
+#################################################
+# Node / React
+#################################################
+
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.vite/
+frontend/.cache/
+
+#################################################
+# Python / FastAPI
+#################################################
+
+ai-service/venv/
+ai-service/__pycache__/
+ai-service/**/*.pyc
+ai-service/.pytest_cache/
+ai-service/.mypy_cache/
+ai-service/.ruff_cache/
+ai-service/.coverage
+ai-service/htmlcov/
+
+#################################################
+# Python Model Files (Optional)
+#################################################
+
+ai-service/temp/
+ai-service/uploads/
+
+#################################################
+# Maven / Spring Boot
+#################################################
+
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+#################################################
+# Spring Tool Suite
+#################################################
+
+backend/.apt_generated
+backend/.classpath
+backend/.factorypath
+backend/.project
+backend/.settings/
+backend/.springBeans
+backend/.sts4-cache
+
+#################################################
+# NetBeans
+#################################################
+
+backend/nbproject/private/
+backend/nbbuild/
+backend/dist/
+backend/nbdist/
+backend/.nb-gradle/
+backend/build/
+
+#################################################
+# Java Compiled Files
+#################################################
+
+*.class
+*.jar
+*.war
+*.ear
+
+#################################################
+# Maven Wrapper Exceptions
+#################################################
+
+!backend/.mvn/wrapper/maven-wrapper.properties
+!backend/mvnw
+!backend/mvnw.cmd
+
+#################################################
+# Generated Images
+#################################################
+
+*.tmp
+*.bak
+
+#################################################
+# Database Dumps
+#################################################
+
+*.sql.bak
+*.dump
+
+#################################################
+# Supabase Local
+#################################################
+
+supabase/.temp/
+
+#################################################
+# Misc
+#################################################
+
+*.swp
+*.swo
